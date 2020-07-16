@@ -12,7 +12,7 @@ Download the release of this project (you'll also need [a new version of Python]
 ### Step 4 - Editing the XML
 Unfortunately, what you can do with the edited XML is limited. You cannot add messages to the file; all custom text has to replace existing messages. With that out of the way, let's go replace some text!
 
-You can change any text entry in the XML file. If you want to add an emoji, use `<emoji name="button_a" />`.  A (probably) complete list of the emojis you can use can be found [here](https://github.com/epichickensoup/honoruty).  The color tag is formatted `<color name="pink" />`, and you can use the colors listed [here](https://github.com/epichickensoup/honoruty).
+You can change any text entry in the XML file. If you want to add an emoji, use `<emoji name="button_a" />`.  A (probably) complete list of the emojis you can use can be found [here](https://github.com/epichickensoup/honoruty/blob/master/csv/emoji_hex.csv).  The color tag is formatted `<color name="pink" />`, and you can use the colors listed [here](https://github.com/epichickensoup/honoruty/blob/master/csv/color_hex.csv). If you want to write Mario's name, don't.  Instead, use the `<pluber style="name" />` tag. Check the file and the [`csv` folder](https://github.com/epichickensoup/honoruty/tree/master/csv) for the other tags you can use!
 
 ### Step 5 - Converting the XML back into a BMG
 As long as `message.xml` and `message.bmg` are in the same folder, drag the XML file onto `xml2msg.bat` and `message.bmg` will be replaced!
