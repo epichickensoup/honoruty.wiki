@@ -1,0 +1,1 @@
+In the olden days, you had to use a hex editor to make changes to messages in Super Mario Galaxy.
