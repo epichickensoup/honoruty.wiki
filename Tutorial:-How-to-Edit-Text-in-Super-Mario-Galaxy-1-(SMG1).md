@@ -7,7 +7,7 @@ Use Hackio's [WiiExplorer](https://github.com/SuperHackio/WiiExplorer/releases/l
 Start WiiExplorer, click File -> Open, and select your `Message.arc`. Right-click `message.bmg` and select "Export selected", then choose a convenient location to save the file.  Right-click `messageid.tbl` and export it to the same folder as `message.bmg`.
 
 ### Step 3 - Converting message.bmg to an XML
-Download the release of this project (you'll also need [Python 3.8](https://www.python.org/downloads/) if you don't already have it). `message.bmg` and `messageid.tbl` have to be in the same folder. Now, drop `message.bmg` onto `msg2xml.bat`. The script will create a new file called `message.xml`!
+Download the [newest release](https://github.com/epichickensoup/honoruty/releases/latest) of this project. `message.bmg` and `messageid.tbl` have to be in the same folder. Now, drop `message.bmg` onto `msg2xml.exe`. The program will create a new file called `message.xml`!
 
 ### Step 4 - Editing the XML
 Unfortunately, what you can do with the edited XML is limited. You cannot add messages to the file; all custom text has to replace existing messages. With that out of the way, let's go replace some text!
@@ -15,7 +15,7 @@ Unfortunately, what you can do with the edited XML is limited. You cannot add me
 You can change any text entry in the XML file. If you want to add an emoji, use `<emoji name="button_a" />`.  A (probably) complete list of the emojis you can use can be found [here](https://github.com/epichickensoup/honoruty/blob/master/csv/emoji_hex.csv).  The color tag is formatted `<color name="pink" />`, and you can use the colors listed [here](https://github.com/epichickensoup/honoruty/blob/master/csv/color_hex.csv). If you want to write Mario's name, don't.  Instead, use the `<pluber style="name" />` tag.  Check the other messages or in the [`csv` folder](https://github.com/epichickensoup/honoruty/tree/master/csv) for other tags you can use!
 
 ### Step 5 - Converting the XML back into a BMG
-As long as `message.xml` and `message.bmg` are in the same folder, drag the XML file onto `xml2msg.bat` and `message.bmg` will be replaced!
+As long as `message.xml` and `message.bmg` are in the same folder, drag the XML file onto `xml2msg.exe` and `message.bmg` will be replaced!
 
 ### Step 6 - Hackio's WiiExplorer again
 Right-click `message.bmg` in WiiExplorer and select "Replace Selected".  Choose your new `message.bmg`.  Now, simply save the `.arc` file as `Message.arc`!
