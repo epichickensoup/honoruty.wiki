@@ -24,7 +24,7 @@ The "info" value in the XML file currently consists of 8 numbers in parentheses 
 - 5th number - "Shout", as it is called in MSBT. Can be 0, 1, or 2: 0 = normal message, 1 = appears above head, and 2 = "trap" where message activates when close. A ton of blank messages use a value of 4.
 - 6th number - Text box style. 4 is sign style.
 - 7th number - Matches the obj_arg0 of a message area. 255 is used for "no message area."
-- 8th number - Unknown, usually 255. When 0 or 1, causes the "shout" parameter to be ignored.
+- 8th number - Unknown, usually 255. When 0 or 1, causes the "shout" parameter to be ignored (the default behaviour 0 is used).
 
 ***
-Thanks to Evanbowl for figuring out the 6th and 7th bytes!
+Thanks to Evanbowl for figuring out the purposes of the 6th and 7th bytes!
