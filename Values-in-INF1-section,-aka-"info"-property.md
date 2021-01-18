@@ -9,7 +9,7 @@ The 12 bytes, which are in fact documented by `struct.tbl` through mostly unknow
 0x07 | single byte | unknown
 0x08 | single byte | "Shout"
 0x09 | single byte | unknown
-0x0a | single byte | unknown, often FF
+0x0a | single byte | Pertains to message areas, often FF
 0x0b | single byte | unknown, often FF
 ```
 
@@ -23,5 +23,9 @@ The "info" value in the XML file currently consists of 8 numbers in parentheses 
 - 4th number - Unknown.
 - 5th number - "Shout", as it is called in MSBT. Can be 0, 1, or 2: 0 = normal message, 1 = appears above head, and 2 = "trap" where message activates when close.
 - 6th number - Unknown.
-- 7th number - Unknown, usually 255.
+- 7th number - Matches the obj_arg0 of a message area. 255 is used for "no message area."
 - 8th number - Unknown, usually 255.
+
+
+***
+Thanks to Evanbowl for figuring out the 7th byte!
