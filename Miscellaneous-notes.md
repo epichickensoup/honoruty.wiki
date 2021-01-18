@@ -1,0 +1,1 @@
+It appears to be completely safe to delete `struct.tbl` from `Message.arc`.
