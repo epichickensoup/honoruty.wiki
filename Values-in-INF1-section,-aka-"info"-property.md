@@ -21,7 +21,7 @@ The "info" value in the XML file currently consists of 8 numbers in parentheses 
 - Second number - Unknown.
 - Third number - Sound byte. Most of the possible values for this byte can be found in [sound_ids.csv](https://github.com/epichickensoup/honoruty/tree/master/csv/sound_ids.csv).
 - 4th number - Unknown.
-- 5th number - "Shout", as it is called in MSBT. Can be 0, 1, or 2: 0 = normal message, 1 = appears above head, and 2 = "trap" where message activates when close. A ton of blank messages use a value of 4.
+- 5th number - "Shout", as it is called in MSBT. Can be 0, 1, or 2: 0 = normal message, 1 = appears above head, and 2 = "trap" where message activates when close. A value of 4 is used by many blank messages; however, it does not appear functional.
 - 6th number - Text box style. 4 is sign style.
 - 7th number - Matches the obj_arg0 of a message area. 255 is used for "no message area."
 - 8th number - Unknown, usually 255. When 0, causes the "shout" parameter to be ignored (the default behaviour 0 is used).
